@@ -1,16 +1,67 @@
-## 📊 Amazon Prime Video Dashboard -- PowerBI
+## PrimeStream Analytics – Power BI Dashboard
 
-## 📌 Project Overview
+📊 **PrimeStream Analytics** is an interactive **Power BI dashboard** designed to analyze and visualize content trends, ratings, genres, and release patterns from a Prime Video–style streaming platform.  
+This project demonstrates strong skills in **data modeling, DAX, and business-focused storytelling** using Power BI.
 
-The aim was to perform exploratory data analysis and dashboard reporting on a curated dataset of Amazon Prime titles, showcasing insights into the platform's content library,
+## 🚀 Project Overview
 
-genre trends, production countries, and content growth patterns.
+The goal of this project is to transform raw streaming content data into **actionable insights** that help understand:
+- Content distribution across genres
+- Trends in movie and TV show releases
+- Viewer ratings and popularity patterns
+- Regional and temporal insights
 
-With the growing scale of digital content, understanding user preferences, content distribution, and production behavior has become vital for any streaming platform. 
+This dashboard is ideal for **business stakeholders, data analysts, and product teams** looking to make data-driven decisions.
 
-This project leverages **Power BI** to design an interactive and insightful dashboard for Amazon Prime Video’s global content offerings. 
+## 🧩 Key Features
 
-It helps viewers, analysts, and decision-makers visualize and interpret content-related patterns more effectively.
+- 📈 Interactive Power BI dashboard
+- 🎬 Analysis of Movies & TV Shows
+- 🗂 Genre-wise content distribution
+- ⭐ Ratings and popularity insights
+- 📅 Release year trends
+- 🌍 Country-wise content overview
+- 🎛 Dynamic slicers & filters for exploration
+
+---
+
+## 🛠 Tech Stack
+
+- **Power BI Desktop**
+- **DAX (Data Analysis Expressions)**
+- **Power Query**
+- **Data Modeling**
+- **CSV / Excel Dataset**
+
+---
+
+## 📊 Dashboard Insights
+
+- Identifies **most popular genres**
+- Highlights **content growth over years**
+- Compares **Movies vs TV Shows**
+- Reveals **rating distributions**
+- Tracks **regional content presence**
+
+---
+
+## 📁 Dataset Information
+
+- Source: Publicly available streaming platform dataset
+- Format: CSV / Excel
+- Contains:
+  - Title
+  - Genre
+  - Release Year
+  - Country
+  - Rating
+  - Type (Movie / TV Show)
+
+> Dataset used strictly for educational and portfolio purposes.
+
+---
+
+## 📷 Dashboard Preview
 
 ![image](https://github.com/user-attachments/assets/7c3d1b46-c4a8-4184-879e-dff6cdd5298b)
 
