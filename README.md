@@ -129,26 +129,4 @@ The dataset `amazon_prime_titles.csv` includes:
 
 - **Content Ratings**: Breakdown of content by maturity rating (e.g., PG, TV-MA).
 
-## 🖥️ Tools & Technologies Used
 
-- **Power BI**: For dashboard design and visual analytics.
-
-- **Microsoft Excel**: For initial data preprocessing (where required).
-
-- **Python (optional)**: Used in earlier data cleaning stages.
-
-- **Amazon Prime Titles Dataset**: Publicly available metadata of Prime content.
-
----
-
-## 📈 Dashboard Features
-
-The Power BI dashboard includes:
-
-- Interactive slicers (year, country, genre, type)
-
-- Visualizations: bar charts, treemaps, KPIs, line graphs
-
-- Clean, dark-themed design reflecting Prime Video branding
-
-- Drill-through pages for detailed content exploration
