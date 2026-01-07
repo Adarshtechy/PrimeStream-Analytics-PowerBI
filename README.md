@@ -79,15 +79,14 @@ This dashboard is ideal for **business stakeholders, data analysts, and product 
 
 
 ## 📁 Files Included
-
+```
+primestream-analytics-powerbi/
+|
 ├── Amazon-Prime-Dashboard.pbix # Power BI dashboard file
-
 ├── amazon_prime_titles.csv # Dataset of Amazon Prime titles
-
 ├── Prime video logo.png # Logo used in the dashboard and README
-
 ├── README.md # Project documentation
-
+```
 
 ## 📊 Key Features
 
