@@ -129,3 +129,15 @@ The dataset `amazon_prime_titles.csv` includes:
 - **Content Ratings**: Breakdown of content by maturity rating (e.g., PG, TV-MA).
 
 
+## 🚀 How to Use
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Adarshtechy/primestream-analytics-powerbi.git
+   ```
+
+2. Open the primestream-analytics-powerbi in Power BI Desktop
+
+3. Load the dataset (primestream-analytics-powerbi) if prompted
+
+4. Explore filters and visuals to gain insights
